@@ -96,7 +96,7 @@ export function AppointmentForm() {
           />
         </div>
 
-        <div className="field">
+        <div className="field field-full">
           <label htmlFor="visitType">Visit type</label>
           <select
             id="visitType"
@@ -110,7 +110,7 @@ export function AppointmentForm() {
           </select>
         </div>
 
-        <div className="field">
+        <div className="field field-full">
           <label htmlFor="preferredWindow">Preferred time window</label>
           <select
             id="preferredWindow"
