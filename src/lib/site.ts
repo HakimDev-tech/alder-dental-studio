@@ -1,4 +1,4 @@
-export const SITE_URL = "https://alder-dental-studio-abdelhakimkoumad-5510s-projects.vercel.app";
+export const SITE_URL = "https://alder-dental-studio-zeta.vercel.app";
 export const SITE_HOSTNAME = new URL(SITE_URL).hostname;
 export const SITE_NAME = "Alder Dental Studio";
 export const SITE_TAGLINE = "Calm, unhurried dentistry designed around comfort.";
